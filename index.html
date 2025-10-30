@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Junior AIBA — Portfolio</title>
+    <meta name="description" content="Portfolio of Junior KOURANANG AIBA: About, Resume, Projects, Labs, and Contact." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="nav">
+        <div class="nav__brand">Junior AIBA<span class="accent">•</span>Portfolio</div>
+        <nav class="nav__links" aria-label="Primary">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#resume">Resume</a>
+            <a href="#projects">Projects</a>
+            <a href="#labs">Lab Challenges</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="navToggle" class="nav__toggle" aria-expanded="false" aria-controls="navDrawer" aria-label="Menu">
+            &#9776;
+        </button>
+    </header>
+
+    <aside id="navDrawer" class="drawer" aria-hidden="true">
+        <a href="#home" class="drawer__link">Home</a>
+        <a href="#about" class="drawer__link">About</a>
+        <a href="#resume" class="drawer__link">Resume</a>
+        <a href="#projects" class="drawer__link">Projects</a>
+        <a href="#labs" class="drawer__link">Lab Challenges</a>
+        <a href="#contact" class="drawer__link">Contact</a>
+    </aside>
+
+    <main>
+        <!-- Home / Hero -->
+        <section id="home" class="section hero" aria-labelledby="home-title">
+            <div class="hero__bg"></div>
+            <div class="hero__content">
+                <img class="hero__avatar" src="assets/Junior (1).png" alt="Portrait of Junior KOURANANG AIBA" onerror="this.onerror=null;this.src='assets/placeholder-avatar.svg';" />
+                <h1 id="home-title" class="hero__title">Junior KOURANANG AIBA</h1>
+                <p class="hero__tag">Information Security & Forensics student — Cybersecurity • Ethical Hacking • Digital Forensics</p>
+                <div class="hero__cta">
+                    <a class="btn btn--primary" href="#projects">View Projects</a>
+                    <a class="btn" href="#contact">Contact</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section" aria-labelledby="about-title">
+            <h2 id="about-title" class="section__title">About Me</h2>
+            <div class="about">
+                <div class="about__panel">
+                    <div class="about__pills">
+                        <span class="pill">Cybersecurity</span>
+                        <span class="pill">Ethical Hacking</span>
+                        <span class="pill">Digital Forensics</span>
+                    </div>
+                    <p>I am a passionate Information Security and Forensics student at KCA University, dedicated to building expertise in
+                        cybersecurity, ethical hacking, and digital forensics. I also have experience transcribing French audio and video
+                        content, combining technical precision with language skills to support clear and accurate communication.</p>
+                    <ul class="about__highlights">
+                        <li>Currently pursuing BSc in Information Security & Forensics — KCA University</li>
+                        <li>Bilingual: French (native) • English (B2–C1)</li>
+                        <li>Freelance transcriptionist (Amberscript, TranscribeMe)</li>
+                    </ul>
+                </div>
+                <div class="about__panel">
+                    <dl class="kv">
+                        <div class="kv__row"><dt>Passport</dt><dd>RA7592149</dd></div>
+                        <div class="kv__row"><dt>Date of Birth</dt><dd>3 Nov 2001</dd></div>
+                        <div class="kv__row"><dt>Place of Birth</dt><dd>N'Djamena, Chad</dd></div>
+                        <div class="kv__row"><dt>Nationality</dt><dd>Chadian</dd></div>
+                        <div class="kv__row"><dt>Gender</dt><dd>Male</dd></div>
+                        <div class="kv__row"><dt>Address</dt><dd>Roysambu, TRM Drive, 56808-00200, Nairobi, Kenya</dd></div>
+                        <div class="kv__row"><dt>Phone</dt><dd><a href="tel:+254704714763">(+254) 704714763</a></dd></div>
+                        <div class="kv__row"><dt>Email</dt><dd><a href="mailto:jkouranang@gmail.com">jkouranang@gmail.com</a></dd></div>
+                        <div class="kv__row"><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/junior-k-346010230/" target="_blank" rel="noreferrer">/junior-k-346010230</a></dd></div>
+                    </dl>
+                    <div class="about__stats">
+                        <div class="stat"><span class="stat__num">2024–</span><span class="stat__label">Years Active</span></div>
+                        <div class="stat"><span class="stat__num">FR/EN</span><span class="stat__label">Languages</span></div>
+                        <div class="stat"><span class="stat__num">Nairobi</span><span class="stat__label">Location</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume -->
+        <section id="resume" class="section" aria-labelledby="resume-title">
+            <h2 id="resume-title" class="section__title">Resume</h2>
+            <div class="resume">
+                <div class="resume__col resume__panel">
+                    <h3 class="resume__heading">Academic Background</h3>
+                    <ul class="list timeline">
+                        <li>
+                            <div class="item">
+                                <div class="item__title">KCA University — Nairobi, Kenya</div>
+                                <div class="item__meta">Jan 2024 - Current</div>
+                                <div class="item__desc">Bachelor of Science in Information Security and Forensics</div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="item">
+                                <div class="item__title">Lycée Français de Tananarive — Antananarivo, Madagascar</div>
+                                <div class="item__meta">2018 - 2020</div>
+                                <div class="item__desc">High School Diploma</div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="item">
+                                <div class="item__title">Institut Victor Hugo — Yaoundé, Cameroon</div>
+                                <div class="item__meta">2015 - 2017</div>
+                                <div class="item__desc">Junior Secondary School Certificate</div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="item">
+                                <div class="item__title">École Primaire Jean Jacques Rousseau</div>
+                                <div class="item__meta">2008 - 2011</div>
+                                <div class="item__desc">Certificate of Primary Studies</div>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <h3 class="resume__heading">Language Skills</h3>
+                    <ul class="list timeline">
+                        <li>
+                            <div class="item">
+                                <div class="item__title">Mother Tongues</div>
+                                <div class="item__desc">French, Gabri</div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="item">
+                                <div class="item__title">English</div>
+                                <div class="item__desc">Understanding (Listening, Reading): C1, B2 • Speaking (Production, Interaction): B2, B2 • Writing: B2</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="resume__col resume__panel">
+                    <h3 class="resume__heading">Work Experience</h3>
+                    <ul class="list timeline">
+                        <li>
+                            <div class="item">
+                                <div class="item__title">Freelance Transcriptionist (French Language) — AMBERSCRIPT B.V.</div>
+                                <div class="item__meta">June 2024 - Current • Amsterdam, Netherlands</div>
+                                <ul class="item__bullets">
+                                    <li>Listened to audio/video and accurately transcribed spoken content into written text.</li>
+                                    <li>Edited and proofread transcripts for accuracy, clarity, and proper formatting.</li>
+                                    <li>Identified and labeled speakers in recordings.</li>
+                                    <li>Adhered to Amberscript's style guidelines and confidentiality requirements.</li>
+                                    <li>Met deadlines and flagged unclear sections with timestamps.</li>
+                                    <li>Used Amberscript's transcription tools and collaborated for feedback.</li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="item">
+                                <div class="item__title">Freelance Transcriptionist (French Language) — TranscribeMe</div>
+                                <div class="item__meta">February 2024 - Current • Oakland, United States</div>
+                                <ul class="item__bullets">
+                                    <li>Transcribed interviews, meetings, and academic material.</li>
+                                    <li>Edited transcripts to strict quality standards and client guidelines.</li>
+                                    <li>Distinguished and labeled multiple speakers in complex files.</li>
+                                    <li>Met tight deadlines while maintaining high accuracy.</li>
+                                    <li>Applied timestamps and flagged inaudible segments.</li>
+                                    <li>Handled confidential information with data security best practices.</li>
+                                    <li>Used proprietary platform and incorporated reviewer feedback.</li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <h3 class="resume__heading">Skills</h3>
+                    <div class="item">
+                        <div class="item__title">Software & Tools</div>
+                        <ul class="tags">
+                            <li>Microsoft PowerPoint</li>
+                            <li>Photoshop</li>
+                            <li>Ooona</li>
+                            <li>oTranscribe</li>
+                            <li>Microsoft Word</li>
+                            <li>Microsoft Excel</li>
+                            <li>Google Drive</li>
+                            <li>Zoom</li>
+                            <li>Amberscript Text Editor</li>
+                            <li>TranscribeMe Text Editor</li>
+                        </ul>
+                    </div>
+                    <div class="item" style="margin-top:.75rem">
+                        <div class="item__title">Social & Other Skills</div>
+                        <ul class="tags">
+                            <li>Social Media</li>
+                            <li>Good listener</li>
+                            <li>Clear communicator</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section" aria-labelledby="projects-title">
+            <h2 id="projects-title" class="section__title">Projects</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="assets/original.jpg" alt="Budget Buddy app screenshot" onerror="this.onerror=null;this.src='assets/placeholder-wide.svg';">
+                    <div class="card__body">
+                        <h3 class="card__title">Budget Buddy</h3>
+                        <p class="card__text">Android app for personal finance management.</p>
+                        <ul class="list list--tight" style="margin:.25rem 0 0 1rem;">
+                            <li>Track expenses and plan category-based budgets</li>
+                            <li>Financial dashboards, budgeting tips, built-in calculator</li>
+                            <li>Future: graphs, reminders, dark mode, cloud sync</li>
+                        </ul>
+                        <div class="card__tags" style="margin-top:.5rem;">
+                            <span>Android (Java)</span><span>SQLite</span>
+                        </div>
+                        <div class="card__actions">
+                            <a class="btn btn--small" href="https://github.com/jak0d" target="_blank" rel="noreferrer">Code</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="assets/images (2).jpeg" alt="AI Timetabler system screenshot" onerror="this.onerror=null;this.src='assets/placeholder-wide.svg';">
+                    <div class="card__body">
+                        <h3 class="card__title">AI Timetabler</h3>
+                        <p class="card__text">AI-driven scheduling system for academic institutions.</p>
+                        <ul class="list list--tight" style="margin:.25rem 0 0 1rem;">
+                            <li>Auto-generates conflict-free timetables; manages courses and venues</li>
+                            <li>Real-time updates; export to PDF/Excel/CSV/iCal</li>
+                        </ul>
+                        <div class="card__tags" style="margin-top:.5rem;">
+                            <span>Node.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Redis</span><span>Python (OR-Tools)</span>
+                        </div>
+                        <div class="card__tags" style="margin-top:.25rem;">
+                            <span>JWT</span><span>Jest</span>
+                        </div>
+                        <div class="card__actions">
+                            <a class="btn btn--small" href="https://github.com/jak0d" target="_blank" rel="noreferrer">Code</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="assets/Screenshot 2025-10-31 022149.png" alt="VeilTrack web app screenshot" onerror="this.onerror=null;this.src='assets/placeholder-wide.svg';">
+                    <div class="card__body">
+                        <h3 class="card__title">VeilTrack</h3>
+                        <p class="card__text">Full-stack file tracking and analysis web app.</p>
+                        <ul class="list list--tight" style="margin:.25rem 0 0 1rem;">
+                            <li>Embed encrypted trackers; scan macros/scripts</li>
+                            <li>Log access (IP, device, location); PDF reports</li>
+                            <li>Extras: dark mode, CSV logs, optional AI analysis and cloud</li>
+                        </ul>
+                        <div class="card__tags" style="margin-top:.5rem;">
+                            <span>React</span><span>Tailwind</span><span>Flask</span><span>AES</span><span>ChaCha20</span><span>Recharts</span>
+                        </div>
+                        <div class="card__actions">
+                            <a class="btn btn--small" href="https://github.com/jak0d" target="_blank" rel="noreferrer">Code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Lab Challenges -->
+        <section id="labs" class="section" aria-labelledby="labs-title">
+            <h2 id="labs-title" class="section__title">Lab Challenges</h2>
+            <div class="labs">
+                <details class="lab" open>
+                    <summary class="lab__summary">🔓 Offensive Security Intro</summary>
+                    <div class="lab__body">
+                        <div class="lab__grid">
+                            <div>
+                                <h4>Problem</h4>
+                                <p>Simulate a web hacking scenario using real-world vulnerabilities.</p>
+                                <h4>Approach</h4>
+                                <p>Manually tested for XSS and SQL Injection using browser-based tools.</p>
+                                <h4>Tools Used</h4>
+                                <ul class="tags"><li>Developer Tools</li><li>Burp Suite</li></ul>
+                                <h4>Key Takeaways</h4>
+                                <ul class="list list--tight">
+                                    <li>Discovered how client-side weaknesses can be exploited.</li>
+                                    <li>Learned the critical role of input validation.</li>
+                                </ul>
+                            </div>
+                            <figure class="lab__shot">
+                                <img src="assets/images.jpeg" alt="Offensive security" onerror="this.onerror=null;this.src='assets/placeholder-wide.svg';" />
+                                <figcaption>Offensive Security</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="lab">
+                    <summary class="lab__summary">📡 Wifi Hacking 101</summary>
+                    <div class="lab__body">
+                        <div class="lab__grid">
+                            <div>
+                                <h4>Problem</h4>
+                                <p>Conduct attacks on WPA/WPA2-protected networks.</p>
+                                <h4>Approach</h4>
+                                <p>Simulated a rogue hotspot, captured handshakes, and cracked passwords.</p>
+                                <h4>Tools Used</h4>
+                                <ul class="tags"><li>Aircrack-ng</li><li>Wireshark</li></ul>
+                                <h4>Key Takeaways</h4>
+                                <ul class="list list--tight">
+                                    <li>Understood WPA authentication process.</li>
+                                    <li>Learned practical password cracking techniques.</li>
+                                </ul>
+                            </div>
+                            <figure class="lab__shot">
+                                <img src="assets/images (1).jpeg" alt="Wifi hacking screenshot" onerror="this.onerror=null;this.src='assets/placeholder-wide.svg';" />
+                                <figcaption>Wifi Hacking</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="lab">
+                    <summary class="lab__summary">🛡️ Junior Security Analyst Intro</summary>
+                    <div class="lab__body">
+                        <div class="lab__grid">
+                            <div>
+                                <h4>Problem</h4>
+                                <p>Simulate blue-team analyst role handling live alerts.</p>
+                                <h4>Approach</h4>
+                                <p>Investigated incidents, triaged logs, and drafted reports from simulated SIEM tools.</p>
+                                <h4>Tools Used</h4>
+                                <ul class="tags"><li>Splunk (Simulated)</li><li>TryHackMe Platform</li></ul>
+                                <h4>Key Takeaways</h4>
+                                <ul class="list list--tight">
+                                    <li>Gained experience in alert triaging and monitoring.</li>
+                                    <li>Practiced documenting and escalating incidents.</li>
+                                </ul>
+                            </div>
+                            <figure class="lab__shot">
+                                <img src="assets/maxresdefault.jpg" alt="Junior security analyst screenshot" onerror="this.onerror=null;this.src='assets/placeholder-wide.svg';" />
+                                <figcaption>Junior Security Analyst</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section" aria-labelledby="contact-title">
+            <h2 id="contact-title" class="section__title">Contact</h2>
+            <div class="contact__grid">
+                <article class="contact__card">
+                    <div class="contact__icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16a2 2 0 0 1 2 2v.4l-10 5.6L2 8.4V8a2 2 0 0 1 2-2Z" fill="#e5e5e5"/><path d="M2 9.5v6.5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9.5l-10 5.6L2 9.5Z" fill="#e5e5e5"/></svg>
+                    </div>
+                    <div class="contact__body">
+                        <h3>Email</h3>
+                        <p><a href="mailto:jkouranang@gmail.com">jkouranang@gmail.com</a></p>
+                        <div class="contact__actions">
+                            <button class="btn btn--small" data-copy="jkouranang@gmail.com">Copy</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="contact__card">
+                    <div class="contact__icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 10.8c1.2 2.4 3.2 4.4 5.6 5.6l2.2-2.2c.2-.2.5-.3.8-.2 1 .3 2 .4 3 .4.4 0 .8.3.8.8v3.5c0 .4-.3.8-.8.8C9.7 19.5 4.5 14.3 4.5 7.8c0-.4.3-.8.8-.8H8.8c.4 0 .8.3.8.8 0 1 .1 2 .4 3 .1.3 0 .6-.2.8L6.6 10.8Z" fill="#e5e5e5"/></svg>
+                    </div>
+                    <div class="contact__body">
+                        <h3>Phone / WhatsApp</h3>
+                        <p><a href="tel:+254704714763">(+254) 704 714 763</a></p>
+                        <div class="contact__actions">
+                            <a class="btn btn--small" href="https://wa.me/254704714763" target="_blank" rel="noreferrer">WhatsApp</a>
+                            <button class="btn btn--small" data-copy="+254704714763">Copy</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="contact__card">
+                    <div class="contact__icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.45 3H3.55A.55.55 0 0 0 3 3.55v16.9c0 .3.25.55.55.55h9.1v-7.35H10.6V10.6h2.05v-1.8c0-2.03 1.24-3.14 3.05-3.14.87 0 1.62.06 1.84.09v2.13h-1.26c-.99 0-1.18.47-1.18 1.16v1.56h2.36l-.31 2.05h-2.05V21h4.02c.3 0 .55-.25.55-.55V3.55c0-.3-.25-.55-.55-.55Z" fill="#e5e5e5"/></svg>
+                    </div>
+                    <div class="contact__body">
+                        <h3>LinkedIn</h3>
+                        <p><a href="https://www.linkedin.com/in/junior-k-346010230/" target="_blank" rel="noreferrer">/junior-k-346010230</a></p>
+                        <div class="contact__actions">
+                            <a class="btn btn--small" href="https://www.linkedin.com/in/junior-k-346010230/" target="_blank" rel="noreferrer">Open</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="contact__card">
+                    <div class="contact__icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.38 7.86 10.9.58.1.79-.25.79-.56v-2.02c-3.2.69-3.87-1.36-3.87-1.36-.53-1.33-1.3-1.68-1.3-1.68-1.06-.73.08-.72.08-.72 1.18.08 1.81 1.22 1.81 1.22 1.04 1.78 2.72 1.26 3.38.97.11-.75.41-1.26.75-1.55-2.56-.29-5.26-1.28-5.26-5.69 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.11-3.06 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.83 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.59.23 2.77.11 3.06.75.81 1.2 1.84 1.2 3.1 0 4.42-2.7 5.39-5.27 5.67.42.36.8 1.09.8 2.2v3.26c0 .31.21.67.8.56A10.99 10.99 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z" fill="#e5e5e5"/></svg>
+                    </div>
+                    <div class="contact__body">
+                        <h3>GitHub</h3>
+                        <p><a href="https://github.com/jak0d" target="_blank" rel="noreferrer">@jak0d</a></p>
+                        <div class="contact__actions">
+                            <a class="btn btn--small" href="https://github.com/jak0d" target="_blank" rel="noreferrer">Open</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="contact__card">
+                    <div class="contact__icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C7.58 2 4 5.42 4 9.84c0 5.79 6.51 11.68 7.01 12.13.54.48 1.44.48 1.98 0 .5-.45 7.01-6.34 7.01-12.13C20 5.42 16.42 2 12 2Zm0 12.1c-1.99 0-3.6-1.61-3.6-3.6S10.01 6.9 12 6.9s3.6 1.61 3.6 3.6-1.61 3.6-3.6 3.6Z" fill="#e5e5e5"/></svg>
+                    </div>
+                    <div class="contact__body">
+                        <h3>Location</h3>
+                        <p>Roysambu, TRM Drive, 56808-00200<br/>Nairobi, Kenya</p>
+                    </div>
+                </article>
+
+                <article class="contact__card">
+                    <div class="contact__icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm8-1h-1.26A7.97 7.97 0 0 0 13 3.26V2a1 1 0 1 0-2 0v1.26A7.97 7.97 0 0 0 5.26 7H4a1 1 0 1 0 0 2h1.26A7.97 7.97 0 0 0 11 18.74V20a1 1 0 1 0 2 0v-1.26A7.97 7.97 0 0 0 18.74 9H20a1 1 0 1 0 0-2Z" fill="#e5e5e5"/></svg>
+                    </div>
+                    <div class="contact__body">
+                        <h3>Availability</h3>
+                        <p>Open to internships and freelance opportunities.<br/>Response time: within 24 hours.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>© <span id="year"></span> | Junior KOURANANG AIBA</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
